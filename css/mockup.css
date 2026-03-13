@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    line-height: 1;   
+}
+h1 {
+  font-size: 2em;
+}
+h2 {
+  font-size: 1.75em;
+}
+h3 {
+  font-size: 1.5em;
+}
+h4{
+    font-size: 1.25em;
+}
+h5 {
+    font-size: 1em;
+}
+h6{
+    font-size: 0.75em;
+}
+
+#logo{
+    background-color: #222f3f;
+    padding: 0.5em 0em 0.5em 2em;
+}
+#explore{
+    background-color: #364757;
+    color: white;
+    padding: 0.5em;
+}
+.exploreS{
+    display: inline;
+    padding-left: 1.5em;
+    font-weight: 400;
+}
+main{
+    text-align: center;
+}
+.orange{
+    background-color: #f56600;
+    margin: 2.5em;
+    color: white;
+    padding: 0.5em;
+}
+#gift{
+    background-image: url(./images/bg-image.png);
+    background-size: contain;
+    margin-left: 2.5em;
+    margin-right: 2.5em;
+    padding: 1em;
+}
+.giftText{
+    color: white;
+    margin: 1.5em;
+}
+.specialp{
+    display: inline;
+    margin-right: 0.5em;
+    font-size: 1.25em;
+}
+#find{
+    text-align: start;
+    margin-left: 5em;
+    margin-top: 2em;
+}
+.window{
+    margin: 2.5em;
+    margin-top: 0em;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; 
+    padding: 20px;
+}
+.griglia{ 
+    border-radius: 40px;
+    overflow: hidden;    
+    background-color: #f3f3f3; 
+}
+.griglia img{
+    width: 100%;
+    height: 100%;
+}
+.gaming{
+    margin: 2.5em;
+}
+footer{
+     font-family: 'Montserrat', sans-serif;
+}
+.back{
+    background-color: #364757;
+    text-align: center;
+    font-size: 1.2em;
+    padding: 0.5em;
+    color: #f3f3f3;
+}
+.end{
+    background-color: #222f3f;
+    text-align: center;
+    padding-top: 3em;
+    padding-bottom: 4em;
+}
+.backtop{
+    color: #f3f3f3;
+}
+body a{
+    text-decoration: none;
+}
